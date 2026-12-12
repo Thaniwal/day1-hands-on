@@ -8,3 +8,4 @@ __pycache__/
 .ipynb_checkpoints/
 *_log.txt
 *_done.txt
+*_out.txt
