@@ -6,3 +6,5 @@ pretrain_log.txt
 pretrain_err.txt
 __pycache__/
 .ipynb_checkpoints/
+*_log.txt
+*_done.txt
