@@ -1,0 +1,8 @@
+.venv/
+data/
+checkpoints/
+*.log
+pretrain_log.txt
+pretrain_err.txt
+__pycache__/
+.ipynb_checkpoints/
